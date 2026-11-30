@@ -1,4 +1,4 @@
-PROMETHEUS_IMAGE := prom/prometheus:v3.15.1
+PROMETHEUS_IMAGE := prom/prometheus:v3.16.0
 PROMTOOL := docker run --rm --entrypoint promtool -v "$(CURDIR)/prometheus:/etc/prometheus:ro" -w /etc/prometheus/rules $(PROMETHEUS_IMAGE)
 STATICCHECK := honnef.co/go/tools/cmd/staticcheck@v0.8.2
 GOVULNCHECK := golang.org/x/vuln/cmd/govulncheck@v1.9.0
