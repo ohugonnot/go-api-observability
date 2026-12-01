@@ -6,6 +6,7 @@ rule_files:
 
 evaluation_interval: 1m
 
+# Without it promtool picks a random group order: alerts run on last minute's ratios and fire a step late.
 group_eval_order:
   - invoice-api-slo-ratios
   - invoice-api-slo-alerts
