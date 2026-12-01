@@ -6,6 +6,10 @@ rule_files:
 
 evaluation_interval: 1m
 
+group_eval_order:
+  - invoice-api-slo-ratios
+  - invoice-api-slo-alerts
+
 tests:
   # 2% errors (20x the budget) for 70 minutes: pending first, then a page.
   - name: sustained fast burn pages after the 2m "for"
