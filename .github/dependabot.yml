@@ -4,18 +4,30 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
   - package-ecosystem: gomod
     directory: /
     schedule:
       interval: weekly
+    groups:
+      go:
+        patterns: ["*"]
   - package-ecosystem: docker # Dockerfile base images
     directory: /
     schedule:
       interval: weekly
+    groups:
+      docker:
+        patterns: ["*"]
   - package-ecosystem: docker-compose
     directory: /
     schedule:
       interval: weekly
+    groups:
+      compose:
+        patterns: ["*"]
     ignore:
       # Jaeger 2.21+ removed the v1 HTTP API used by Grafana's Jaeger
       # datasource: see "Design choices" in the README. A version range
