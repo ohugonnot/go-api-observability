@@ -23,7 +23,7 @@ It is a teaching example, not a production template.
   (`docker compose version`); `curl` and `jq` are only needed by `make e2e`. Go is not needed: the API and the
   load generator are built in containers.
 - **Local development** (`make run`, `make test`, `make lint`, `make vuln`): Go 1.26
-  (the `toolchain` line of `go.mod` asks for go1.26.10).
+  (the `toolchain` line of `go.mod` asks for go1.26.12).
 - `make`, or run the commands of the `Makefile` by hand.
 
 ## Layout
@@ -268,10 +268,10 @@ or a logging driver plugin, i.e. more privileges than the rest of the stack.
 
 ## Versions
 
-Go 1.26 (toolchain go1.26.10), go.opentelemetry.io/otel v1.47.0, otelhttp v0.72.0,
-prometheus/client_golang v1.25.0, golang.org/x/net v0.62.0. Images:
-otel/opentelemetry-collector-contrib:0.164.0, jaegertracing/jaeger:2.20.0,
-prom/prometheus:v3.15.1, grafana/grafana:13.2.5, golang:1.26.10-alpine3.24,
+Go 1.26 (toolchain go1.26.12), go.opentelemetry.io/otel v1.48.0, otelhttp v0.73.0,
+prometheus/client_golang v1.25.0, golang.org/x/net v0.64.0. Images:
+otel/opentelemetry-collector-contrib:0.167.0, jaegertracing/jaeger:2.20.0,
+prom/prometheus:v3.17.0, grafana/grafana:13.4.0, golang:1.27.5-alpine3.24,
 gcr.io/distroless/static-debian13:nonroot (pinned by digest).
 
 ## Verification
